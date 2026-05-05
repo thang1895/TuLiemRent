@@ -1,0 +1,357 @@
+/* Welcome Banner */
+.welcome-banner {
+  background: linear-gradient(135deg, #6b46c1 0%, #4c1d95 100%);
+  border-radius: 12px;
+  padding: 32px;
+  color: white;
+  margin-bottom: 24px;
+  position: relative;
+  overflow: hidden;
+  box-shadow: 0 10px 25px rgba(107, 70, 193, 0.2);
+}
+
+.welcome-banner::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 50%;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.1));
+  transform: skewX(-20deg) translateX(50%);
+}
+
+.banner-content h1 {
+  font-size: 20px;
+  font-weight: 600;
+  margin: 0 0 20px 0;
+  max-width: 600px;
+  line-height: 1.4;
+}
+
+.banner-actions {
+  display: flex;
+  gap: 16px;
+  position: relative;
+  z-index: 10;
+}
+
+.banner-actions button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+  border: none;
+}
+
+.btn-banner-primary {
+  background-color: white;
+  color: #6b46c1;
+}
+
+.btn-banner-primary:hover {
+  background-color: #f7fafc;
+  transform: translateY(-2px);
+}
+
+.btn-banner-secondary {
+  background-color: rgba(255, 255, 255, 0.2);
+  color: white;
+  backdrop-filter: blur(4px);
+}
+
+.btn-banner-secondary:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+}
+
+/* Stat Cards */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.stat-card {
+  background: white;
+  border-radius: 12px;
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.02);
+  border: 1px solid #edf2f7;
+  position: relative;
+}
+
+.stat-icon {
+  width: 50px;
+  height: 50px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.stat-info {
+  flex: 1;
+}
+
+.stat-value {
+  font-size: 24px;
+  font-weight: 700;
+  color: #2d3748;
+  margin: 0 0 4px 0;
+}
+
+.stat-label {
+  font-size: 13px;
+  color: #718096;
+  margin: 0;
+}
+
+.stat-badge {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 8px;
+  border-radius: 12px;
+}
+
+.total-badge { color: #a0aec0; background: #edf2f7; }
+.trend-up { color: #38a169; background: #c6f6d5; }
+.clear-badge { color: #d69e2e; background: #fefcbf; }
+.new-badge { color: #805ad5; background: #e9d8fd; }
+
+/* Dashboard Content Grid */
+.dashboard-content-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+}
+
+.card-box {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.02);
+  border: 1px solid #edf2f7;
+  padding: 24px;
+}
+
+.mb-6 { margin-bottom: 24px; }
+
+.section-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.section-header h2 {
+  font-size: 16px;
+  font-weight: 600;
+  color: #2d3748;
+  margin: 0;
+}
+
+.view-all-link {
+  font-size: 13px;
+  color: #6b46c1;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.view-all-link:hover { text-decoration: underline; }
+
+/* Table */
+.table-responsive {
+  overflow-x: auto;
+}
+
+.admin-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.admin-table th {
+  text-align: left;
+  font-size: 12px;
+  font-weight: 600;
+  color: #a0aec0;
+  text-transform: uppercase;
+  padding-bottom: 12px;
+  border-bottom: 1px solid #edf2f7;
+}
+
+.admin-table td {
+  padding: 16px 0;
+  border-bottom: 1px solid #edf2f7;
+  vertical-align: middle;
+}
+
+.admin-table tr:last-child td {
+  border-bottom: none;
+}
+
+.td-house-info {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.house-sm-img {
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.house-title {
+  font-weight: 600;
+  font-size: 14px;
+  color: #2d3748;
+  margin: 0 0 4px 0;
+}
+
+.house-address {
+  font-size: 12px;
+  color: #718096;
+  margin: 0;
+}
+
+.status-badge {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.status-badge.published {
+  background-color: #c6f6d5;
+  color: #2f855a;
+}
+
+.price-text {
+  font-weight: 600;
+  color: #4a5568;
+}
+
+.action-btn {
+  background: #edf2f7;
+  border: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #4a5568;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.edit-btn:hover { background: #e2e8f0; }
+
+/* Quick Actions Grid */
+.actions-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+
+.action-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 20px 10px;
+  border-radius: 12px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 14px;
+  transition: transform 0.2s;
+}
+
+.action-box:hover {
+  transform: translateY(-2px);
+}
+
+.add-btn { background-color: #ebf4ff; color: #3182ce; }
+.hot-btn { background-color: #fed7d7; color: #e53e3e; }
+.review-btn { background-color: #fefcbf; color: #d69e2e; }
+.setting-btn { background-color: #edf2f7; color: #4a5568; }
+
+/* Top Districts */
+.district-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.district-item {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.d-name {
+  width: 120px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #4a5568;
+}
+
+.d-bar-bg {
+  flex: 1;
+  height: 6px;
+  background-color: #edf2f7;
+  border-radius: 3px;
+  overflow: hidden;
+}
+
+.d-bar-fill {
+  height: 100%;
+  background-color: #6b46c1;
+  border-radius: 3px;
+}
+
+.d-count {
+  font-size: 13px;
+  font-weight: 600;
+  color: #4a5568;
+  width: 24px;
+  text-align: right;
+}
+
+/* Animations */
+.animate-fade-in {
+  animation: fadeIn 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsive */
+@media (max-width: 1200px) {
+  .dashboard-content-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 900px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
